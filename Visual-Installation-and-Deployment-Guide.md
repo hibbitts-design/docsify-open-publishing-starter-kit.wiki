@@ -7,7 +7,7 @@ Choose the name for your new repository to contain the copied site files and the
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-publishing-install-2.png)
 
 ## Step 3: Set Up GitHub Pages
-Go to **Settings** of your newly created repository, tap the **Pages** tab (on the left-hand side), choose **main branch/docs folder** and finally tap the **Save** button (see more details in the [Docsify documentation](https://docsify.js.org/#/deploy?id=github-pages))
+Go to **Settings** of your newly created repository, tap the **Pages** tab (on the left-hand side), choose **main branch**, then **docs folder** and finally tap the **Save** button (see more details in the [Docsify documentation](https://docsify.js.org/#/deploy?id=github-pages))
 ![](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/docsify-open-publishing-install-3.png)
 
 ## Step 4: View Your Site
